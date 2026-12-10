@@ -15,11 +15,11 @@ jobs:
     steps:
     # 1. 複製 GitHub 倉庫程式碼到虛擬主機上
     - name: Checkout repository code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v5
 
     # 2. 安裝 Python 環境
     - name: Set up Python
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
         python-version: '3.10'
 
